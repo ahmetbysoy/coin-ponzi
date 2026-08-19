@@ -1,5 +1,7 @@
 # Ramazan Flow
 
+**Canlı terminal:** https://coin-ponzi.vercel.app
+
 Gerçek zamanlı, salt-okunur BTC/USD market-microstructure terminali. React + Vite + TypeScript ile modüler olarak yeniden yazıldı. Sentetik veri, mock işlem veya rastgele fiyat üretmez.
 
 ## Çalıştırma

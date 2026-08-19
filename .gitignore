@@ -25,6 +25,8 @@ pnpm-debug.log*
 
 # caches
 .vite/
+.vercel/
+.vercel-stage/
 .npm/
 *.tsbuildinfo
 
